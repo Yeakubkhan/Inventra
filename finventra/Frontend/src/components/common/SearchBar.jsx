@@ -15,7 +15,7 @@ export default function SearchBar({
                 value={value ?? ""}
                 onChange={onChange}
                 placeholder={placeholder}
-                className="w-full bg-transparent text-sm outline-none"
+                className="w-full bg-transparent text-sm text-black outline-none"
             />
 
             {value && (

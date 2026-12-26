@@ -1,5 +1,11 @@
-import BasicPage from "./BasicPage";
+import AddPage from "../components/layout/AddPage";
 
-export default function Products() {
-    return <BasicPage title="Products" description="Manage your products and stock." />;
-}
+const Products = () => {
+    return (
+        <div>
+            <AddPage />
+        </div>
+    );
+};
+
+export default Products;

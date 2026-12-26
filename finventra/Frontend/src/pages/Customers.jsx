@@ -1,5 +1,11 @@
-import BasicPage from "./BasicPage";
 
-export default function Customers() {
-    return <BasicPage title="Customers" description="Manage your customers." />;
-}
+
+const Customers = () => {
+    return (
+        <div>
+
+        </div>
+    );
+};
+
+export default Customers;
